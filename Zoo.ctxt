@@ -1,0 +1,12 @@
+#BlueJ class context
+#Fri Dec 04 19:43:34 CET 2026
+comment0.target=Zoo
+comment0.text=\r\n Write a description of class Zoo here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=Zoo()
+comment2.target=Zviera[] getZvierata()
+comment3.target=Vybeh[] getPoleVybehov()
+comment4.params=vybeh
+comment4.target=boolean pridatVybeh(Vybeh)
+comment5.target=boolean jePrazdna()
+comment6.target=void aktualizaciaStavov()
+numComments=7

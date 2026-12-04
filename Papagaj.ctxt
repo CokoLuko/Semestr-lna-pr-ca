@@ -1,0 +1,19 @@
+#BlueJ class context
+#Fri Dec 04 19:44:46 CET 2026
+comment0.target=Papagaj
+comment0.text=\r\n Write a description of class Papagaj here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=meno vek hmostnost pohlavie farba
+comment1.target=Papagaj(java.lang.String, int, double, boolean, PapagajFarby)
+comment10.target=double minimalnaPozadovanaTeplota()
+comment11.target=void setDennaDavka()
+comment12.target=VybehTypy kdePatrim()
+comment13.target=java.lang.String toString()
+comment2.target=Papagaj()
+comment3.target=PapagajFarby getFarba()
+comment4.target=java.lang.String druh()
+comment5.target=Potrava potrava()
+comment6.target=double dennaDavka()
+comment7.target=double potrebnaPlocha()
+comment8.target=double minimalnaVyskaVoliery()
+comment9.target=double potrebnyObjem()
+numComments=14

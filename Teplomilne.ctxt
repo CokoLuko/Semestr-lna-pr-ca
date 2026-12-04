@@ -1,0 +1,6 @@
+#BlueJ class context
+#Fri Dec 04 09:19:45 CET 2026
+comment0.target=Teplomilne
+comment0.text=\r\n Write a description of interface Teplomilne here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=double minimalnaPozadovanaTeplota()
+numComments=2

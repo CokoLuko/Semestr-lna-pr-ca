@@ -1,0 +1,28 @@
+#BlueJ class context
+#Fri Dec 04 19:43:34 CET 2026
+comment0.target=Zviera
+comment0.text=\r\n Write a description of class Zviera here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=meno vek hmostnost masozravec pohlavie
+comment1.target=Zviera(java.lang.String, int, double, boolean, boolean)
+comment10.target=java.lang.String druh()
+comment11.target=Potrava potrava()
+comment12.target=double dennaDavka()
+comment13.target=double potrebnaPlocha()
+comment14.target=VybehTypy kdePatrim()
+comment15.target=void setDennaDavka()
+comment16.target=double denneNaklady()
+comment17.target=boolean jeMasozravec()
+comment18.target=java.lang.String menoADruh()
+comment19.target=java.lang.String toString()
+comment2.target=int getId()
+comment3.target=java.lang.String getMeno()
+comment4.params=meno
+comment4.target=boolean setMeno(java.lang.String)
+comment5.target=int getVek()
+comment6.params=vek
+comment6.target=boolean setVek(int)
+comment7.target=double getHmotnost()
+comment8.params=hmotnost
+comment8.target=boolean setHmotnost(double)
+comment9.target=boolean getPohlavie()
+numComments=20

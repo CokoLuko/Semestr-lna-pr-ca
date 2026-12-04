@@ -1,0 +1,11 @@
+#BlueJ class context
+#Thu Dec 03 14:48:58 CET 2026
+comment0.target=VybehTypy
+comment0.text=\r\n Enumeration class Potrava - write a description of the enum class here\r\n\r\n @author (your name here)\r\n @version (version number or date here)\r\n
+comment1.params=nazov denne_naklady
+comment1.target=VybehTypy(java.lang.String, double)
+comment2.target=java.lang.String getNazov()
+comment3.target=double getDenneNaklady()
+comment4.params=denne_naklady
+comment4.target=void setDenneNaklady(double)
+numComments=5

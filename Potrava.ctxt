@@ -1,0 +1,11 @@
+#BlueJ class context
+#Fri Dec 04 19:43:34 CET 2026
+comment0.target=Potrava
+comment0.text=\r\n Enumeration class Potrava - write a description of the enum class here\r\n\r\n @author (your name here)\r\n @version (version number or date here)\r\n
+comment1.params=nazov cenaKg
+comment1.target=Potrava(java.lang.String, double)
+comment2.target=java.lang.String getNazov()
+comment3.target=double getCena()
+comment4.params=cena
+comment4.target=void setCena(double)
+numComments=5

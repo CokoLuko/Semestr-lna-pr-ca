@@ -1,0 +1,15 @@
+#BlueJ class context
+#Thu Dec 03 15:51:23 CET 2026
+comment0.target=Logy
+comment1.target=Logy()
+comment2.target=void posunId()
+comment3.params=text
+comment3.target=void log(java.lang.String)
+comment4.target=void logSwitch()
+comment5.params=text
+comment5.target=void info(java.lang.String)
+comment6.params=text
+comment6.target=void chyba(java.lang.String)
+comment7.params=co text
+comment7.target=void speci(java.lang.String, java.lang.String)
+numComments=8

@@ -1,0 +1,8 @@
+#BlueJ class context
+#Fri Dec 04 11:35:25 CET 2026
+comment0.target=PapagajFarby
+comment0.text=\r\n Enumeration class PapagajFarby - write a description of the enum class here\r\n\r\n @author (your name here)\r\n @version (version number or date here)\r\n
+comment1.params=nazov
+comment1.target=PapagajFarby(java.lang.String)
+comment2.target=java.lang.String getNazov()
+numComments=3
