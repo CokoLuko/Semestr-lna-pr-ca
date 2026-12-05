@@ -1,10 +1,15 @@
 #BlueJ class context
-#Fri Dec 04 19:43:34 CET 2026
+#Sat Dec 05 22:18:48 CET 2026
 comment0.target=Aplikacia
 comment0.text=\r\n Write a description of class Aplikacia here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
-comment1.target=Aplikacia()
-comment2.params=text
-comment2.target=void info(java.lang.String)
-comment3.target=java.lang.String nahodneMeno()
-comment4.target=void vypisLogy()
-numComments=5
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.target=Aplikacia()
+comment3.params=text
+comment3.target=void info(java.lang.String)
+comment4.target=java.lang.String nahodneMeno()
+comment5.params=rok
+comment5.target=java.lang.String roky(int)
+comment6.target=void vypisLogy()
+comment7.target=void konzola()
+numComments=8

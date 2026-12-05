@@ -23,9 +23,10 @@ public abstract class Zviera
         auto_id++;
 
         this.meno = meno;
-        this.vek = vek;
-        this.hmotnost = hmostnost;
+        this.vek = vek < 0 ? 0 : vek;
+        this.hmotnost = hmostnost < 0 ? 1 : hmostnost;
         this.masozravec = masozravec;
+        this.pohlavie = pohlavie;
     }
 
     // public Zviera(String meno) {
@@ -45,6 +46,9 @@ public abstract class Zviera
     }
 
     public boolean setMeno(String meno) {
+        if (this.meno == null || this.meno == "") {
+            return false;
+        }
         String stare = this.meno;
         this.meno = meno;
         Aplikacia.info("Zviera " + stare + " je premenované na " + this.meno);

@@ -5,7 +5,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class Papagaj extends Zviera implements Teplomilne, Lietajuce, Spolocenske, trojrozmernePohybujuceSa
+public class Papagaj extends Zviera implements Teplomilne, Lietajuce, Spolocenske, TrojrozmernePohybujuceSa
 {
     private double denna_davka;
     private double potrebna_plocha = 4; // v m2

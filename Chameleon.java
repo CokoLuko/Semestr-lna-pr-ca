@@ -5,7 +5,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class Chameleon extends Zviera implements Teplomilne, trojrozmernePohybujuceSa
+public class Chameleon extends Zviera implements Teplomilne, TrojrozmernePohybujuceSa
 {
     private double denna_davka;
     private double potrebna_plocha = 0.25; // v m2

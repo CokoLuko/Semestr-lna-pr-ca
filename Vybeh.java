@@ -16,7 +16,7 @@ public class Vybeh
     private double vyska;
     private double denne_naklady;
 
-    private Zviera [] poleZvierat; 
+    private Zviera [] poleZvierat;
 
     public Vybeh(String nazov, VybehTypy typ, double plocha, double vyska) {
         this.id = auto_id;
@@ -24,9 +24,9 @@ public class Vybeh
 
         this.nazov = nazov;
         this.typ_vybehu = typ;
-        this.plocha = plocha;
-        this.vyska = vyska;
-        this.denne_naklady = (typ_vybehu == VybehTypy.OHRADA ? plocha : plocha*vyska)/(typ_vybehu == VybehTypy.OHRADA ? 100 : 100) * typ_vybehu.getDenneNaklady() ;
+        this.plocha = plocha < 0 ? 1 : plocha;
+        this.vyska = vyska < 0 ? 1 : vyska;
+        this.denne_naklady = (typ_vybehu == VybehTypy.OHRADA ? plocha : plocha*vyska)/(typ_vybehu == VybehTypy.OHRADA ? 100 : 100) * typ_vybehu.getDenneNaklady(); // 100 je pri obidvoch preto lebo je to myslem na 100 m2 a 10 m2 v prípade vyskoveho vybehu ale krat vyska
 
         this.poleZvierat = new Zviera[0];
     } 
@@ -53,6 +53,9 @@ public class Vybeh
     }
 
     public boolean setNazov(String nazov) {
+        if (nazov == null || nazov == "") {
+            return false;
+        }
         this.nazov = nazov;
         return true;
     }
@@ -102,12 +105,18 @@ public class Vybeh
     }
 
     public boolean zmenaVelkosti(double plocha, double vyska) {
-        if (jeZmenaMozna(plocha, vyska) && setPlocha(plocha) && setVyska(vyska)) {
+        // double p = this.plocha, v = this.vyska;
+        if (jeZmenaMozna(plocha, vyska)) {
+            // možn treba overiť aj tieto dve
+            if (setPlocha(plocha) && setVyska(vyska)) {
+                Aplikacia.info("Plocha alebo vyska vybehu" + nazovATyp() + " bola zamietnutá");
+                return false;
+            }
+            Aplikacia.info("Rozmery výbehu " + nazovATyp() + " bola zmenené");
             return true;
         } else {
-            double p = this.plocha, v = this.vyska;
-            setPlocha(p);
-            setVyska(v);
+            // setPlocha(p);
+            // setVyska(v);
             return false;
         }
     }
@@ -117,9 +126,9 @@ public class Vybeh
             if (!patriSem(zviera)) {
                 Aplikacia.info(getNazov() + " [" + getTypVybehu() + "]: Zviera " + zviera.getMeno() + ", druhu + " + zviera.druh() + ", do tohto výbehu nepatrí.");
             } else if (!zmestiSa(zviera)) {
-                Aplikacia.info(getNazov() + " [" + getTypVybehu() + "]: Zviera " + zviera.getMeno() + ", druhu + " + zviera.druh() + ", sa dohto výbehu už nezmestí.");
+                Aplikacia.info(getNazov() + " [" + getTypVybehu() + "]: Zviera " + zviera.getMeno() + ", druhu " + zviera.druh() + ", sa dohto výbehu už nezmestí.");
             } else if (jeTuZviera(zviera)) {
-                Aplikacia.info(getNazov() + " [" + getTypVybehu() + "]: Zviera " + zviera.getMeno() + ", druhu + " + zviera.druh() + ", už je v tomto výbehu.");
+                Aplikacia.info(getNazov() + " [" + getTypVybehu() + "]: Zviera " + zviera.getMeno() + ", druhu " + zviera.druh() + ", už je v tomto výbehu.");
             }
             // ešte by sa dalo pridať, že je v inom výbehu
             return false;
@@ -200,7 +209,7 @@ public class Vybeh
         } else {
             double obsadeny_objem = 0;
             for (Zviera zviera:this.poleZvierat) {
-                obsadeny_objem += ((trojrozmernePohybujuceSa)zviera).potrebnyObjem();
+                obsadeny_objem += ((TrojrozmernePohybujuceSa)zviera).potrebnyObjem();
             }
             return plocha * vyska - obsadeny_objem;
         }
@@ -214,7 +223,7 @@ public class Vybeh
         if (this.typ_vybehu == VybehTypy.OHRADA) {
             return volneMiesto() >= zviera.potrebnaPlocha() ? true : false;
         } else {
-            return volneMiesto() >= ((trojrozmernePohybujuceSa)zviera).potrebnyObjem() ? true : false;
+            return volneMiesto() >= ((TrojrozmernePohybujuceSa)zviera).potrebnyObjem() ? true : false;
         }
     }
 
@@ -256,5 +265,10 @@ public class Vybeh
 
     private boolean jeZmenaMozna(double plocha, double vyska) {
         return volneMiestoAk(plocha, vyska) >= 0 ? true : false;
+    }
+
+    public boolean znesuHo(Zviera zviera) {
+        // DOKONCIT !!!
+        return true;
     }
 }

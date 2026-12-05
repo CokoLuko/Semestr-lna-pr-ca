@@ -5,14 +5,14 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class Delfin extends Zviera implements Spolocenske, trojrozmernePohybujuceSa
+public class Delfin extends Zviera implements Spolocenske, TrojrozmernePohybujuceSa
 {
     private double denna_davka;
     private double potrebna_plocha = 275; // v m2
     private double minimalna_hlbka_vody = 3.5; // v m
     // bežná hmotnosť samica 200 kg, samec 250 kg
 
-    private int hlasitost_hvizdania; // v dB
+    private double hlasitost_hvizdania; // v dB
 
     public Delfin(String meno, int vek, double hmostnost, boolean pohlavie) {
         super(meno, vek, hmostnost, true, pohlavie);
@@ -25,7 +25,7 @@ public class Delfin extends Zviera implements Spolocenske, trojrozmernePohybujuc
         this("Žubrienka", 3, 200, true);
     }
 
-    public int getHlasitostHvizdania() {
+    public double getHlasitostHvizdania() {
         return this.hlasitost_hvizdania;
     }
 
@@ -76,7 +76,7 @@ public class Delfin extends Zviera implements Spolocenske, trojrozmernePohybujuc
         String text = super.toString();
         text += "Minimálna hĺbka vody: " + Double.toString(minimalnaHlbkaVody()) + " m" + Aplikacia.enter;
         text += "Minimálny objem vody (na ks): " + " m3" + Double.toString(potrebnyObjem()) + Aplikacia.enter;
-        text += "Hlasitosť hvizdania: " + Integer.toString(getHlasitostHvizdania()) + " dB" + Aplikacia.enter;
+        text += "Hlasitosť hvizdania: " + Double.toString(getHlasitostHvizdania()) + " dB" + Aplikacia.enter;
         return text;
     }
 }
